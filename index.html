@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =========================================================================
+         QUICK EDIT GUIDE (यहाँ से आप अपनी डिटेल्स आसानी से बदल सकते हैं):
+         1. WhatsApp Preview (OG Tags): नीचे og:image और og:url में अपने होस्ट किए गए
+            कवर फोटो और वेबसाइट का लिंक डालें।
+         2. Romantic Music: अपने पसंद का कोई भी रोमांटिक गाना (जैसे Din Shagna Da / Kudmayi)
+            'music.mp3' नाम से इसी फोल्डर में रख दें—वह अपने आप बजने लगेगा।
+         3. Events & Timings: "EDITABLE: EVENTS SCHEDULE" सर्च करके समय बदलें।
+         4. Family Contacts: "EDITABLE: FAMILY CONTACTS" में आदित्य जी का 10-डिजिट नंबर
+            चेक कर लें।
+    ========================================================================== -->
+
+    <title>Wedding Invitation | Aditya &amp; Juhi — 15 Jan 2027</title>
+
+    <!-- ==================== 1. WHATSAPP RICH LINK PREVIEW (OPEN GRAPH) ==================== -->
+    <!-- EDITABLE: Replace 'https://your-website.com/cover-photo.jpg' with your hosted 1200x630px cover image URL -->
+    <!-- EDITABLE: Replace 'https://your-website.com/' with your final hosted website URL -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wedding Invitation | Aditya & Juhi — 15 Jan 2027">
+    <meta property="og:description" content="|| Shri Mahaviray Namah || With the blessings of Late Shri Anand Kumar Jain & Smt. Kalpana Jain, we cordially invite you to the royal wedding of Aditya Jain & Juhi Jain at Neelkanth Garden, Firozabad.">
+    <meta property="og:image" content="https://vodaassure.github.io/wedding-invite/wedding-preview.jpg">
+    <meta property="og:image:secure_url" content="https://vodaassure.github.io/wedding-invite/wedding-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="883">
+    <meta property="og:url" content="https://vodaassure.github.io/wedding-invite/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wedding Invitation | Aditya & Juhi — 15 Jan 2027">
+    <meta name="twitter:description" content="Join us in celebrating the royal wedding of Aditya Jain & Juhi Jain on 15 January 2027 at Neelkanth Garden, Firozabad.">
+    <meta name="twitter:image" content="https://vodaassure.github.io/wedding-invite/wedding-preview.jpg">
+
+    <!-- Google Fonts: Cinzel Decorative, Playfair Display, Tiro Devanagari Hindi, Noto Serif Devanagari, Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- html2canvas CDN for "Save Card as Image" -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <style>
+        /* ==================== CSS VARIABLES & RESET ==================== */
+        :root {
+            --maroon-deep: #3A0202;
+            --maroon-dark: #4A0404;
+            --maroon: #6B0F1A;
+            --maroon-light: #8A1826;
+            --gold: #D4AF37;
+            --gold-light: #F3E5AB;
+            --gold-dark: #A67C1E;
+            --ivory: #FDFBF7;
+            --ivory-warm: #F5EFE2;
+            --text-dark: #3B090F;
+            --text-muted: #6D464B;
+            --nav-height: 72px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            background-color: var(--ivory);
+            color: var(--text-dark);
+            font-family: 'Poppins', 'Noto Serif Devanagari', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        body.curtain-locked {
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        body.lang-hi {
+            font-family: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
+        }
+
+        /* ==================== ROYAL OPENING CURTAIN OVERLAY ==================== */
+        #curtainOverlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: visibility 1.3s ease;
+        }
+
+        #curtainOverlay.opened {
+            pointer-events: none;
+            visibility: hidden;
+        }
+
+        .curtain-panel {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 50.5%;
+            background:
+                repeating-linear-gradient(
+                    90deg,
+                    rgba(0, 0, 0, 0.16) 0px,
+                    rgba(0, 0, 0, 0.02) 28px,
+                    rgba(255, 215, 130, 0.04) 56px,
+                    rgba(0, 0, 0, 0.16) 84px
+                ),
+                radial-gradient(circle at center, var(--maroon) 0%, var(--maroon-dark) 55%, var(--maroon-deep) 100%);
+            transition: transform 1.35s cubic-bezier(0.77, 0, 0.175, 1);
+            z-index: 1;
+            box-shadow: inset 0 0 90px rgba(0, 0, 0, 0.65);
+        }
+
+        .curtain-left {
+            left: 0;
+            border-right: 3px solid var(--gold);
+        }
+
+        .curtain-right {
+            right: 0;
+            border-left: 3px solid var(--gold);
+        }
+
+        #curtainOverlay.opened .curtain-left {
+            transform: translateX(-104%);
+        }
+
+        #curtainOverlay.opened .curtain-right {
+            transform: translateX(104%);
+        }
+
+        .curtain-crest {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            width: 90%;
+            max-width: 430px;
+            padding: 2.2rem 1.5rem;
+            background: radial-gradient(circle at top, rgba(74, 4, 4, 0.92), rgba(40, 2, 2, 0.95));
+            border: 2px solid var(--gold);
+            border-radius: 26px;
+            box-shadow: 0 0 0 6px rgba(212, 175, 55, 0.18), 0 28px 65px rgba(0, 0, 0, 0.65);
+            transition: opacity 0.65s ease, transform 0.65s ease;
+        }
+
+        .curtain-crest::before {
+            content: '';
+            position: absolute;
+            inset: 8px;
+            border: 1px dashed rgba(243, 229, 171, 0.4);
+            border-radius: 19px;
+            pointer-events: none;
+        }
+
+        #curtainOverlay.opened .curtain-crest {
+            opacity: 0;
+            transform: scale(0.86);
+        }
+
+        .curtain-invocation {
+            color: var(--gold-light);
+            font-size: 0.98rem;
+            letter-spacing: 1px;
+            margin-bottom: 1.1rem;
+            font-weight: 500;
+        }
+
+        .monogram-seal {
+            width: 112px;
+            height: 112px;
+            margin: 0 auto 1.1rem;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 28%, #FFF6D6 0%, var(--gold) 52%, var(--gold-dark) 100%);
+            color: var(--maroon-deep);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--maroon-deep);
+            box-shadow: 0 0 0 5px rgba(212, 175, 55, 0.35), 0 12px 30px rgba(0, 0, 0, 0.5);
+            animation: sealGlow 2.8s infinite ease-in-out;
+        }
+
+        @keyframes sealGlow {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 5px rgba(212, 175, 55, 0.3), 0 12px 30px rgba(0, 0, 0, 0.5); }
+            50% { transform: scale(1.045); box-shadow: 0 0 0 11px rgba(212, 175, 55, 0.15), 0 16px 36px rgba(0, 0, 0, 0.6); }
+        }
+
+        .monogram-text {
+            font-family: 'Cinzel Decorative', serif;
+            font-size: 1.95rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .curtain-couple {
+            font-family: 'Cinzel Decorative', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.65rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #FFF5CC 0%, var(--gold) 55%, #C99824 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.25rem;
+        }
+
+        .curtain-date {
+            color: var(--gold-light);
+            font-size: 0.92rem;
+            letter-spacing: 1.5px;
+            margin-bottom: 1.6rem;
+            opacity: 0.92;
+        }
+
+        .open-btn {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #FFF2BD 0%, var(--gold) 55%, var(--gold-dark) 100%);
+            color: var(--maroon-deep);
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.9rem 1.85rem;
+            border: none;
+            border-radius: 999px;
+            cursor: pointer;
+            box-shadow: 0 0 24px rgba(212, 175, 55, 0.5), 0 10px 24px rgba(0, 0, 0, 0.4);
+            transition: transform 0.25s ease, filter 0.25s ease;
+        }
+
+        .open-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.07);
+        }
+
+        /* ==================== PETALS SHOWER LAYER ==================== */
+        #petalsLayer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 8000;
+            overflow: hidden;
+        }
+
+        .petal {
+            position: absolute;
+            top: -32px;
+            border-radius: 65% 15% 65% 15%;
+            opacity: 0.9;
+            animation: petalFall linear forwards;
+        }
+
+        @keyframes petalFall {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            12% {
+                opacity: 0.92;
+            }
+            85% {
+                opacity: 0.82;
+            }
+            100% {
+                transform: translateY(108vh) translateX(var(--drift, 55px)) rotate(540deg);
+                opacity: 0;
+            }
+        }
+
+        /* ==================== FIXED TOP-RIGHT LANGUAGE TOGGLE ==================== */
+        .lang-pill {
+            position: fixed;
+            top: 14px;
+            right: 14px;
+            z-index: 1200;
+            display: flex;
+            align-items: center;
+            background: rgba(58, 2, 2, 0.9);
+            border: 1.5px solid var(--gold);
+            border-radius: 999px;
+            padding: 3px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--gold-light);
+            font-family: 'Poppins', 'Noto Serif Devanagari', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--gold-light), var(--gold));
+            color: var(--maroon-deep);
+        }
+
+        /* ==================== FLOATING MUSIC BUTTON (ABOVE BOTTOM NAV) ==================== */
+        .music-fab {
+            position: fixed;
+            bottom: calc(var(--nav-height) + 16px);
+            right: 16px;
+            z-index: 1200;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 60%, var(--gold-dark) 100%);
+            color: var(--maroon-deep);
+            border: 2px solid var(--maroon-deep);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 8px 22px rgba(74, 4, 4, 0.35);
+            transition: transform 0.25s ease;
+        }
+
+        .music-fab:hover {
+            transform: scale(1.08);
+        }
+
+        .music-fab.playing::after {
+            content: '';
+            position: absolute;
+            inset: -6px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            animation: pulseWave 1.8s infinite ease-out;
+        }
+
+        @keyframes pulseWave {
+            0% { transform: scale(0.92); opacity: 0.9; }
+            100% { transform: scale(1.42); opacity: 0; }
+        }
+
+        /* ==================== APP-STYLE MULTI-PAGE VIEWS ==================== */
+        .app-shell {
+            min-height: 100vh;
+            padding-bottom: calc(var(--nav-height) + 28px);
+        }
+
+        .page-view {
+            display: none;
+            animation: pageFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .page-view.active {
+            display: block;
+        }
+
+        @keyframes pageFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ==================== PAGE 1: GRAND WELCOME PAGE (HOME) ==================== */
+        .home-backdrop {
+            min-height: calc(100vh - var(--nav-height));
+            background: radial-gradient(circle at top center, var(--maroon-light) 0%, var(--maroon) 42%, var(--maroon-dark) 82%, var(--maroon-deep) 100%);
+            padding: 4.5rem 1rem 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mandala-bg {
+            position: absolute;
+            top: -120px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 680px;
+            height: 680px;
+            color: var(--gold);
+            opacity: 0.08;
+            pointer-events: none;
+            animation: slowRotate 90s linear infinite;
+        }
+
+        @keyframes slowRotate {
+            from { transform: translateX(-50%) rotate(0deg); }
+            to { transform: translateX(-50%) rotate(360deg); }
+        }
+
+        .home-container {
+            position: relative;
+            z-index: 2;
+            max-width: 620px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        /* Downloadable Royal Physical Card (#royal-invite-card) */
+        #royal-invite-card {
+            position: relative;
+            width: 100%;
+            background: linear-gradient(165deg, #59070F 0%, #4A0404 52%, #350202 100%);
+            border: 2.5px solid var(--gold);
+            border-radius: 26px;
+            padding: 2.4rem 1.5rem 2.2rem;
+            text-align: center;
+            color: var(--ivory);
+            box-shadow: 0 24px 55px rgba(0, 0, 0, 0.45), inset 0 0 40px rgba(212, 175, 55, 0.12);
+            overflow: hidden;
+        }
+
+        .card-inner-border {
+            position: absolute;
+            inset: 10px;
+            border: 1px solid rgba(243, 229, 171, 0.45);
+            border-radius: 18px;
+            pointer-events: none;
+        }
+
+        .corner-ornament {
+            position: absolute;
+            width: 44px;
+            height: 44px;
+            color: var(--gold);
+            opacity: 0.85;
+            pointer-events: none;
+        }
+        .corner-tl { top: 14px; left: 14px; }
+        .corner-tr { top: 14px; right: 14px; transform: scaleX(-1); }
+        .corner-bl { bottom: 14px; left: 14px; transform: scaleY(-1); }
+        .corner-br { bottom: 14px; right: 14px; transform: scale(-1); }
+
+        .sacred-line {
+            color: var(--gold-light);
+            font-size: 0.96rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 0.65rem;
+        }
+
+        .blessings-text {
+            font-size: 0.82rem;
+            color: rgba(253, 251, 247, 0.86);
+            max-width: 440px;
+            margin: 0 auto 1.15rem;
+            line-height: 1.55;
+        }
+
+        .card-couple-name {
+            font-family: 'Cinzel Decorative', 'Tiro Devanagari Hindi', serif;
+            font-size: clamp(1.9rem, 6.5vw, 2.85rem);
+            font-weight: 700;
+            color: var(--gold-light);
+            line-height: 1.22;
+            text-shadow: 0 2px 12px rgba(212, 175, 55, 0.35);
+        }
+
+        .groom-parentage {
+            font-size: 0.78rem;
+            color: rgba(243, 229, 171, 0.88);
+            margin-top: 0.2rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .weds-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 0.55rem auto;
+            max-width: 220px;
+        }
+
+        .weds-line {
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        }
+
+        .weds-word {
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            font-style: italic;
+            color: var(--gold);
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .card-date-pill {
+            display: inline-block;
+            margin-top: 1.25rem;
+            padding: 0.5rem 1.4rem;
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--gold-light);
+            letter-spacing: 1px;
+        }
+
+        .card-venue-line {
+            margin-top: 0.6rem;
+            font-size: 0.88rem;
+            color: rgba(253, 251, 247, 0.88);
+            letter-spacing: 0.6px;
+        }
+
+        /* Countdown Box */
+        .countdown-wrap {
+            width: 100%;
+            background: rgba(58, 2, 2, 0.65);
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            border-radius: 20px;
+            padding: 1.15rem 1rem;
+            text-align: center;
+            color: var(--ivory);
+        }
+
+        .countdown-label-top {
+            font-size: 0.76rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--gold-light);
+            margin-bottom: 0.75rem;
+        }
+
+        .countdown-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+
+        .cd-item {
+            background: rgba(107, 15, 26, 0.65);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            border-radius: 14px;
+            padding: 0.65rem 0.25rem;
+        }
+
+        .cd-num {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: var(--gold-light);
+            line-height: 1.1;
+        }
+
+        .cd-unit {
+            font-size: 0.7rem;
+            color: rgba(253, 251, 247, 0.82);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        /* Home Action Buttons */
+        .home-actions {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .action-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+        }
+
+        .btn-gold {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 55%, var(--gold-dark) 100%);
+            color: var(--maroon-deep);
+            border: none;
+            border-radius: 14px;
+            padding: 0.9rem 1rem;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+        }
+
+        .btn-royal-outline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            width: 100%;
+            background: rgba(58, 2, 2, 0.72);
+            color: var(--gold-light);
+            border: 1.5px solid var(--gold);
+            border-radius: 14px;
+            padding: 0.85rem 0.9rem;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-royal-outline:hover {
+            background: rgba(107, 15, 26, 0.9);
+            transform: translateY(-2px);
+        }
+
+        /* ==================== INNER PAGES COMMON HEADER & LAYOUT ==================== */
+        .page-banner {
+            background: radial-gradient(circle at top center, var(--maroon) 0%, var(--maroon-dark) 65%, var(--maroon-deep) 100%);
+            color: var(--ivory);
+            text-align: center;
+            padding: 4.5rem 1.25rem 2.2rem;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .page-kicker {
+            color: var(--gold-light);
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            margin-bottom: 0.35rem;
+        }
+
+        .page-title {
+            font-family: 'Cinzel Decorative', 'Tiro Devanagari Hindi', serif;
+            font-size: clamp(1.65rem, 5vw, 2.35rem);
+            color: var(--gold-light);
+            font-weight: 700;
+        }
+
+        .page-desc {
+            color: rgba(253, 251, 247, 0.85);
+            font-size: 0.9rem;
+            max-width: 520px;
+            margin: 0.45rem auto 0;
+        }
+
+        .page-content {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 1.8rem 1rem 2rem;
+        }
+
+        /* ==================== PAGE 2: SCHEDULE CARDS ==================== */
+        .day-group-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--maroon-dark);
+            margin: 1.4rem 0 0.85rem;
+        }
+
+        .day-group-title:first-child {
+            margin-top: 0;
+        }
+
+        .day-group-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, var(--gold), transparent);
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1rem;
+        }
+
+        .event-card {
+            background: #FFFFFF;
+            border: 1.5px solid rgba(212, 175, 55, 0.48);
+            border-radius: 18px;
+            padding: 1.25rem;
+            box-shadow: 0 10px 26px -12px rgba(74, 4, 4, 0.14);
+            position: relative;
+        }
+
+        .event-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 0.85rem;
+        }
+
+        .event-emoji {
+            width: 46px;
+            height: 46px;
+            border-radius: 13px;
+            background: var(--ivory-warm);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.45rem;
+            flex-shrink: 0;
+        }
+
+        .event-name {
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--maroon-dark);
+            line-height: 1.2;
+        }
+
+        .dress-badge {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 2px 9px;
+            border-radius: 999px;
+        }
+
+        .dress-yellow { background: #FEF3C7; color: #92400E; border: 1px solid #F59E0B; }
+        .dress-green { background: #DCFCE7; color: #166534; border: 1px solid #22C55E; }
+        .dress-festive { background: #FCE7F3; color: #831843; border: 1px solid #EC4899; }
+
+        .event-meta {
+            border-top: 1px dashed rgba(212, 175, 55, 0.4);
+            padding-top: 0.75rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+
+        /* ==================== PAGE 3: VENUE & TRAVEL GUIDE ==================== */
+        .royal-card {
+            background: #FFFFFF;
+            border: 1.5px solid rgba(212, 175, 55, 0.55);
+            border-radius: 22px;
+            padding: 1.65rem 1.35rem;
+            box-shadow: 0 12px 30px -12px rgba(74, 4, 4, 0.14);
+            margin-bottom: 1.25rem;
+        }
+
+        .venue-center {
+            text-align: center;
+        }
+
+        .venue-icon-circle {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 0.9rem;
+            border-radius: 50%;
+            background: var(--maroon-dark);
+            color: var(--gold-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            border: 2px solid var(--gold);
+        }
+
+        .venue-title {
+            font-family: 'Cinzel Decorative', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.45rem;
+            color: var(--maroon-dark);
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+        }
+
+        .venue-addr {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .btn-maroon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--maroon-dark);
+            color: var(--gold-light);
+            border: 1.5px solid var(--maroon-dark);
+            border-radius: 12px;
+            padding: 0.85rem 1.2rem;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-maroon:hover {
+            background: var(--maroon);
+            transform: translateY(-2px);
+        }
+
+        .btn-ivory-outline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--ivory);
+            color: var(--maroon-dark);
+            border: 1.5px solid var(--gold);
+            border-radius: 12px;
+            padding: 0.85rem 1.2rem;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 0.88rem;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .btn-ivory-outline:hover {
+            background: var(--ivory-warm);
+        }
+
+        .travel-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+            margin-top: 1rem;
+        }
+
+        .travel-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 0.9rem;
+            border-radius: 14px;
+            background: var(--ivory);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+        }
+
+        .travel-icon {
+            font-size: 1.4rem;
+            line-height: 1.2;
+        }
+
+        .travel-item h4 {
+            color: var(--maroon-dark);
+            font-size: 0.96rem;
+            margin-bottom: 2px;
+        }
+
+        .travel-item p {
+            color: var(--text-muted);
+            font-size: 0.86rem;
+        }
+
+        .winter-note {
+            margin-top: 1rem;
+            padding: 0.95rem 1rem;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #FFFBEB, #FEF3C7);
+            border: 1px solid #F59E0B;
+            color: #78350F;
+            font-size: 0.88rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        /* ==================== PAGE 4: FAMILY & CONTACTS ==================== */
+        .swagat-box {
+            text-align: center;
+            background: linear-gradient(160deg, var(--maroon-dark), var(--maroon-deep));
+            color: var(--ivory);
+            border: 2px solid var(--gold);
+            border-radius: 22px;
+            padding: 1.8rem 1.3rem;
+            margin-bottom: 1.25rem;
+            box-shadow: 0 14px 32px rgba(74, 4, 4, 0.24);
+        }
+
+        .swagat-label {
+            color: var(--gold-light);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.35rem;
+        }
+
+        .swagat-name {
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 0.35rem;
+        }
+
+        .swagat-sub {
+            font-size: 0.9rem;
+            color: rgba(253, 251, 247, 0.86);
+        }
+
+        .swagat-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 1.2rem auto;
+            max-width: 240px;
+        }
+
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+        }
+
+        .contact-card {
+            background: #FFFFFF;
+            border: 1.5px solid rgba(212, 175, 55, 0.55);
+            border-radius: 18px;
+            padding: 1.25rem;
+            text-align: center;
+            box-shadow: 0 10px 24px -12px rgba(74, 4, 4, 0.14);
+        }
+
+        .contact-name {
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--maroon-dark);
+        }
+
+        .contact-phone {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin: 0.25rem 0 1rem;
+        }
+
+        .contact-btns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: #15803D;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.72rem 0.6rem;
+            border-radius: 10px;
+        }
+
+        .btn-call {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: var(--maroon-dark);
+            color: var(--gold-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.72rem 0.6rem;
+            border-radius: 10px;
+        }
+
+        /* ==================== FIXED ROYAL BOTTOM NAVIGATION BAR ==================== */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: var(--nav-height);
+            z-index: 1100;
+            background: linear-gradient(180deg, var(--maroon-dark) 0%, var(--maroon-deep) 100%);
+            border-top: 2px solid var(--gold);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 4px 6px;
+            box-shadow: 0 -8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-tab {
+            background: transparent;
+            border: none;
+            color: rgba(243, 229, 171, 0.65);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+            cursor: pointer;
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 0.72rem;
+            font-weight: 500;
+            transition: all 0.25s ease;
+        }
+
+        .nav-tab .nav-icon {
+            font-size: 1.25rem;
+            line-height: 1;
+        }
+
+        .nav-tab.active {
+            color: var(--gold-light);
+            background: rgba(212, 175, 55, 0.16);
+            font-weight: 700;
+        }
+
+        /* ==================== BLESSINGS THANK-YOU MODAL & TOAST ==================== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 8500;
+            background: rgba(30, 2, 2, 0.72);
+            backdrop-filter: blur(5px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-box {
+            background: linear-gradient(160deg, var(--maroon-dark), var(--maroon-deep));
+            color: var(--ivory);
+            border: 2px solid var(--gold);
+            border-radius: 24px;
+            padding: 2rem 1.5rem;
+            max-width: 390px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 24px 55px rgba(0, 0, 0, 0.55);
+            animation: pageFadeIn 0.35s ease;
+        }
+
+        .modal-emoji {
+            font-size: 2.6rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .modal-title {
+            font-family: 'Playfair Display', 'Tiro Devanagari Hindi', serif;
+            color: var(--gold-light);
+            font-size: 1.45rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .modal-text {
+            font-size: 0.92rem;
+            color: rgba(253, 251, 247, 0.9);
+            margin-bottom: 1.4rem;
+        }
+
+        .bless-field {
+            width: 100%;
+            margin-bottom: 0.75rem;
+            padding: 0.7rem 0.85rem;
+            border: 1.5px solid var(--gold);
+            border-radius: 10px;
+            background: var(--ivory);
+            color: var(--text-dark);
+            font: inherit;
+            font-size: 1rem;
+            resize: vertical;
+        }
+
+        .bless-close {
+            margin-top: 0.8rem;
+            background: none;
+            border: none;
+            color: var(--gold-light);
+            font: inherit;
+            cursor: pointer;
+        }
+
+        #toast {
+            position: fixed;
+            bottom: calc(var(--nav-height) + 18px);
+            left: 50%;
+            transform: translate(-50%, 16px);
+            background: var(--maroon-deep);
+            color: var(--gold-light);
+            border: 1.5px solid var(--gold);
+            padding: 0.65rem 1.3rem;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            z-index: 9000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        #toast.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, 0);
+        }
+
+        @media (max-width: 460px) {
+            .action-row-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="curtain-locked">
+
+    <!-- ==================== GRAND ROYAL OPENING CURTAIN ==================== -->
+    <div id="curtainOverlay" role="dialog" aria-label="Royal Wedding Curtain">
+        <div class="curtain-panel curtain-left"></div>
+        <div class="curtain-panel curtain-right"></div>
+
+        <div class="curtain-crest">
+            <p class="curtain-invocation"
+               data-en="|| Shri Mahaviray Namah ||"
+               data-hi="|| श्री महावीराय नमः ||">
+                || Shri Mahaviray Namah ||
+            </p>
+
+            <div class="monogram-seal">
+                <span class="monogram-text">A &amp; J</span>
+            </div>
+
+            <h2 class="curtain-couple" data-en="Aditya &amp; Juhi" data-hi="आदित्य एवं जूही">Aditya &amp; Juhi</h2>
+            <p class="curtain-date" data-en="15 January 2027 • Firozabad" data-hi="15 जनवरी 2027 • फ़िरोज़ाबाद">
+                15 January 2027 • Firozabad
+            </p>
+
+            <button type="button" class="open-btn" onclick="openInvitation()">
+                <span>✨</span>
+                <span data-en="Open Invitation / निमंत्रण खोलें" data-hi="निमंत्रण खोलें / Open Invitation">
+                    Open Invitation / निमंत्रण खोलें
+                </span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Petals Shower Container -->
+    <div id="petalsLayer" aria-hidden="true"></div>
+
+    <!-- ==================== FIXED TOP-RIGHT LANGUAGE TOGGLE ==================== -->
+    <div class="lang-pill" role="group" aria-label="Language Toggle">
+        <button type="button" id="btnHi" class="lang-btn" onclick="setLanguage('hi')">हिंदी</button>
+        <button type="button" id="btnEn" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+    </div>
+
+    <!-- ==================== ROMANTIC BACKGROUND MUSIC ==================== -->
+    <!-- EDITABLE: Place any romantic wedding MP3 (e.g., Din Shagna Da / Kudmayi) named 'music.mp3'
+         in the same folder as index.html to play it automatically! If not found, a warm romantic
+         piano/harp arpeggio plays automatically via Web Audio API. -->
+    <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+    <button type="button" id="musicBtn" class="music-fab" onclick="toggleMusic()" aria-label="Toggle Romantic Music" title="Mute / Unmute Music">
+        <svg id="iconSoundOn" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+        <svg id="iconSoundOff" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+    </button>
+
+    <!-- ==================== APP SHELL (4 DEDICATED PAGES) ==================== -->
+    <main class="app-shell">
+
+        <!-- ==================== PAGE 1: GRAND WELCOME PAGE (HOME) ==================== -->
+        <section id="page-home" class="page-view active">
+            <div class="home-backdrop">
+                <!-- Rotating Mandala Watermark -->
+                <svg class="mandala-bg" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.7">
+                    <circle cx="100" cy="100" r="94" stroke-dasharray="2 3"/>
+                    <circle cx="100" cy="100" r="76"/>
+                    <circle cx="100" cy="100" r="54" stroke-dasharray="4 2"/>
+                    <g transform="translate(100,100)">
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(0)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(30)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(60)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(90)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(120)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(150)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(180)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(210)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(240)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(270)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(300)"/>
+                        <path d="M0,-94 Q15,-58 0,-22 Q-15,-58 0,-94 Z" transform="rotate(330)"/>
+                    </g>
+                </svg>
+
+                <div class="home-container">
+                    <!-- DOWNLOADABLE ROYAL PHYSICAL INVITATION CARD -->
+                    <div id="royal-invite-card">
+                        <div class="card-inner-border"></div>
+
+                        <!-- Ornate Gold Corner Motifs -->
+                        <svg class="corner-ornament corner-tl" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M2 48 L2 14 Q2 2 14 2 L48 2"/>
+                            <path d="M8 38 L8 16 Q8 8 16 8 L38 8" opacity="0.65"/>
+                            <circle cx="14" cy="14" r="2.5" fill="currentColor"/>
+                        </svg>
+                        <svg class="corner-ornament corner-tr" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M2 48 L2 14 Q2 2 14 2 L48 2"/>
+                            <path d="M8 38 L8 16 Q8 8 16 8 L38 8" opacity="0.65"/>
+                            <circle cx="14" cy="14" r="2.5" fill="currentColor"/>
+                        </svg>
+                        <svg class="corner-ornament corner-bl" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M2 48 L2 14 Q2 2 14 2 L48 2"/>
+                            <path d="M8 38 L8 16 Q8 8 16 8 L38 8" opacity="0.65"/>
+                            <circle cx="14" cy="14" r="2.5" fill="currentColor"/>
+                        </svg>
+                        <svg class="corner-ornament corner-br" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M2 48 L2 14 Q2 2 14 2 L48 2"/>
+                            <path d="M8 38 L8 16 Q8 8 16 8 L38 8" opacity="0.65"/>
+                            <circle cx="14" cy="14" r="2.5" fill="currentColor"/>
+                        </svg>
+
+                        <p class="sacred-line"
+                           data-en="|| Shri Mahaviray Namah ||"
+                           data-hi="|| श्री महावीराय नमः ||">
+                            || Shri Mahaviray Namah ||
+                        </p>
+
+                        <p class="blessings-text"
+                           data-en="With the Blessings of Late Shri Anand Kumar Jain &amp; Smt. Kalpana Jain"
+                           data-hi="स्व. श्री आनंद कुमार जैन एवं श्रीमती कल्पना जैन के आशीर्वाद से">
+                            With the Blessings of Late Shri Anand Kumar Jain &amp; Smt. Kalpana Jain
+                        </p>
+
+                        <h1 class="card-couple-name" data-en="Aditya Jain" data-hi="आदित्य जैन">Aditya Jain</h1>
+                        <p class="groom-parentage"
+                           data-en="(Son of Late Shri Anand Kumar Jain &amp; Smt. Kalpana Jain)"
+                           data-hi="(स्व. श्री आनंद कुमार जैन एवं श्रीमती कल्पना जैन के सुपुत्र)">
+                            (Son of Late Shri Anand Kumar Jain &amp; Smt. Kalpana Jain)
+                        </p>
+
+                        <div class="weds-divider">
+                            <span class="weds-line"></span>
+                            <span class="weds-word" data-en="weds" data-hi="संग">weds</span>
+                            <span class="weds-line"></span>
+                        </div>
+
+                        <h1 class="card-couple-name" data-en="Juhi Jain" data-hi="जूही जैन">Juhi Jain</h1>
+                        <p class="groom-parentage"
+                           data-en="(Daughter of Late Shri Anil Jain &amp; Smt. Dolly Jain)"
+                           data-hi="(स्व. श्री अनिल जैन एवं श्रीमती डॉली जैन की सुपुत्री)">
+                            (Daughter of Late Shri Anil Jain &amp; Smt. Dolly Jain)
+                        </p>
+
+                        <div class="card-date-pill"
+                             data-en="Friday, 15 January 2027"
+                             data-hi="शुक्रवार, 15 जनवरी 2027">
+                            Friday, 15 January 2027
+                        </div>
+
+                        <p class="card-venue-line"
+                           data-en="Neelkanth Garden, Raja Ka Taal, Firozabad"
+                           data-hi="नीलकंठ गार्डन, राजा का ताल, फ़िरोज़ाबाद">
+                            Neelkanth Garden, Raja Ka Taal, Firozabad
+                        </p>
+                    </div>
+
+                    <!-- LIVE COUNTDOWN TIMER -->
+                    <div class="countdown-wrap">
+                        <p class="countdown-label-top"
+                           data-en="Countdown to the Royal Wedding"
+                           data-hi="शुभ विवाह में शेष समय">
+                            Countdown to the Royal Wedding
+                        </p>
+                        <div class="countdown-grid" id="countdownGrid">
+                            <div class="cd-item">
+                                <span class="cd-num" id="cdDays">00</span>
+                                <span class="cd-unit" data-en="Days" data-hi="दिन">Days</span>
+                            </div>
+                            <div class="cd-item">
+                                <span class="cd-num" id="cdHours">00</span>
+                                <span class="cd-unit" data-en="Hours" data-hi="घंटे">Hours</span>
+                            </div>
+                            <div class="cd-item">
+                                <span class="cd-num" id="cdMins">00</span>
+                                <span class="cd-unit" data-en="Mins" data-hi="मिनट">Mins</span>
+                            </div>
+                            <div class="cd-item">
+                                <span class="cd-num" id="cdSecs">00</span>
+                                <span class="cd-unit" data-en="Secs" data-hi="सेकंड">Secs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HOME ACTION BUTTONS -->
+                    <div class="home-actions">
+                        <div class="action-row-2">
+                            <button type="button" class="btn-royal-outline" onclick="sendBlessings()">
+                                <span>🌸</span>
+                                <span data-en="Send Blessings" data-hi="आशीर्वाद भेजें">Send Blessings</span>
+                            </button>
+
+                            <button type="button" class="btn-royal-outline" id="saveCardBtn" onclick="saveCardAsImage()">
+                                <span>📥</span>
+                                <span data-en="Save Card as Image" data-hi="कार्ड सेव करें">Save Card as Image</span>
+                            </button>
+                        </div>
+
+                        <button type="button" class="btn-gold" onclick="navigateTo('schedule')">
+                            <span data-en="View Celebration Schedule →" data-hi="कार्यक्रम देखें →">View Celebration Schedule →</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 2: CELEBRATION SCHEDULE ==================== -->
+        <!-- EDITABLE: EVENTS SCHEDULE (यहाँ किसी भी कार्यक्रम का समय या तारीख आसानी से बदलें) -->
+        <section id="page-schedule" class="page-view">
+            <div class="page-banner">
+                <p class="page-kicker" data-en="Wedding Itinerary" data-hi="मांगलिक कार्यक्रम">Wedding Itinerary</p>
+                <h2 class="page-title" data-en="Celebration Schedule" data-hi="शुभ कार्यक्रम विवरण">Celebration Schedule</h2>
+                <p class="page-desc"
+                   data-en="Join us in every joyous ritual as we celebrate love, music, and togetherness."
+                   data-hi="स्नेह, संगीत और उत्सव के हर पावन अवसर पर आपका सपरिवार हार्दिक स्वागत है।">
+                    Join us in every joyous ritual as we celebrate love, music, and togetherness.
+                </p>
+            </div>
+
+            <div class="page-content">
+                <!-- 11 JAN 2027 -->
+                <h3 class="day-group-title" data-en="11 January 2027 • Monday" data-hi="11 जनवरी 2027 • सोमवार">
+                    11 January 2027 • Monday
+                </h3>
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-head">
+                            <div class="event-emoji">🪔</div>
+                            <div>
+                                <h4 class="event-name" data-en="Bhagwan Ke Geet" data-hi="भगवान के गीत">Bhagwan Ke Geet</h4>
+                            </div>
+                        </div>
+                        <div class="event-meta">
+                            <div>📍 <span data-en="Our Residence" data-hi="निवास स्थान">Our Residence</span></div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- DAY 1: 13 JAN 2027 -->
+                <h3 class="day-group-title" data-en="13 January 2027 • Wednesday" data-hi="13 जनवरी 2027 • बुधवार">
+                    13 January 2027 • Wednesday
+                </h3>
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-head">
+                            <div class="event-emoji">🌼</div>
+                            <div>
+                                <h4 class="event-name" data-en="Haldi" data-hi="हल्दी">Haldi</h4>
+                                <span class="dress-badge dress-yellow" data-en="Dress Code: Yellow" data-hi="ड्रेस कोड: पीला">Dress Code: Yellow</span>
+                            </div>
+                        </div>
+                        <div class="event-meta">
+                            <div>🕒 <span data-en="11:00 AM – 2:00 PM" data-hi="सुबह 11:00 – दोपहर 2:00">11:00 AM – 2:00 PM</span></div>
+                            <div>📍 <span data-en="Our Residence" data-hi="निवास स्थान">Our Residence</span></div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- DAY 3: 15 JAN 2027 -->
+                <h3 class="day-group-title" data-en="15 January 2027 • Friday (Wedding Day)" data-hi="15 जनवरी 2027 • शुक्रवार (शुभ विवाह)">
+                    15 January 2027 • Friday (Wedding Day)
+                </h3>
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-head">
+                            <div class="event-emoji">🎶</div>
+                            <div>
+                                <h4 class="event-name" data-en="Sangeet" data-hi="संगीत">Sangeet</h4>
+                                <span class="dress-badge dress-festive" data-en="Dress Code: Festive / Ethnic" data-hi="ड्रेस कोड: फेस्टिव / एथनिक">Dress Code: Festive / Ethnic</span>
+                            </div>
+                        </div>
+                        <div class="event-meta">
+                            <div>🕒 <span data-en="11:00 AM – 2:00 PM" data-hi="सुबह 11:00 – दोपहर 2:00">11:00 AM – 2:00 PM</span></div>
+                            <div>📍 <span data-en="Neelkanth Garden" data-hi="नीलकंठ गार्डन">Neelkanth Garden</span></div>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-head">
+                            <div class="event-emoji">🍽️</div>
+                            <div>
+                                <h4 class="event-name" data-en="Daawat / Dinner" data-hi="दावत (प्रीतिभोज)">Daawat / Dinner</h4>
+                            </div>
+                        </div>
+                        <div class="event-meta">
+                            <div>🕒 <span data-en="4:00 PM – 11:00 PM" data-hi="शाम 4:00 – रात 11:00">4:00 PM – 11:00 PM</span></div>
+                            <div>📍 <span data-en="Neelkanth Garden" data-hi="नीलकंठ गार्डन">Neelkanth Garden</span></div>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-head">
+                            <div class="event-emoji">🐎</div>
+                            <div>
+                                <h4 class="event-name" data-en="Baraat" data-hi="बारात">Baraat</h4>
+                            </div>
+                        </div>
+                        <div class="event-meta">
+                            <div>🕒 <span data-en="7:00 PM – 10:00 PM" data-hi="शाम 7:00 – रात 10:00">7:00 PM – 10:00 PM</span></div>
+                            <div>📍 <span data-en="Neelkanth Garden" data-hi="नीलकंठ गार्डन">Neelkanth Garden</span></div>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-head">
+                            <div class="event-emoji">🔥</div>
+                            <div>
+                                <h4 class="event-name" data-en="Panigrahan Sanskar" data-hi="पाणिग्रहण संस्कार">Panigrahan Sanskar (पाणिग्रहण संस्कार)</h4>
+                            </div>
+                        </div>
+                        <div class="event-meta">
+                            <!-- EDITABLE: Update exact Panigrahan Sanskar timing later if needed -->
+                            <div>🕒 <span data-en="Night" data-hi="रात्रि">Night</span></div>
+                            <div>📍 <span data-en="Neelkanth Garden" data-hi="नीलकंठ गार्डन">Neelkanth Garden</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 3: VENUE & TRAVEL GUIDE ==================== -->
+        <section id="page-venue" class="page-view">
+            <div class="page-banner">
+                <p class="page-kicker" data-en="Location &amp; Travel" data-hi="विवाह स्थल एवं मार्गदर्शन">Location &amp; Travel</p>
+                <h2 class="page-title" data-en="Venue &amp; How to Reach" data-hi="स्थान एवं यात्रा गाइड">Venue &amp; How to Reach</h2>
+            </div>
+
+            <div class="page-content">
+                <!-- VENUE CARD -->
+                <div class="royal-card venue-center">
+                    <div class="venue-icon-circle">📍</div>
+                    <h3 class="venue-title" data-en="Neelkanth Garden" data-hi="नीलकंठ गार्डन">Neelkanth Garden</h3>
+                    <p class="venue-addr"
+                       data-en="Ali Nagar Kenjra, Raja Ka Taal, Firozabad, Uttar Pradesh"
+                       data-hi="अली नगर केंजरा, राजा का ताल, फ़िरोज़ाबाद, उत्तर प्रदेश">
+                        Ali Nagar Kenjra, Raja Ka Taal, Firozabad, Uttar Pradesh
+                    </p>
+
+                    <div class="action-row-2">
+                        <a href="https://maps.google.com/?q=Neelkanth+Garden+Raja+Ka+Taal+Firozabad"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn-maroon">
+                            <span>🗺️</span>
+                            <span data-en="Open in Google Maps" data-hi="गूगल मैप्स पर देखें">Open in Google Maps</span>
+                        </a>
+
+                        <button type="button" class="btn-ivory-outline" onclick="copyVenueAddress()">
+                            <span>📋</span>
+                            <span data-en="Copy Address" data-hi="पता कॉपी करें">Copy Address</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- HOW TO REACH (TRAVEL GUIDE) -->
+                <div class="royal-card">
+                    <h3 class="venue-title" style="font-size: 1.25rem; margin-bottom: 0.25rem;"
+                        data-en="How to Reach (Travel Guide)"
+                        data-hi="कैसे पहुँचें (यात्रा गाइड)">
+                        How to Reach (Travel Guide)
+                    </h3>
+
+                    <div class="travel-list">
+                        <div class="travel-item">
+                            <span class="travel-icon">🚆</span>
+                            <div>
+                                <h4 data-en="Firozabad Railway Station (FZD)" data-hi="फ़िरोज़ाबाद रेलवे स्टेशन (FZD)">
+                                    Firozabad Railway Station (FZD)
+                                </h4>
+                                <p data-en="~7 km (15–20 mins via auto or cab)"
+                                   data-hi="लगभग 7 किमी (ऑटो या कैब से 15–20 मिनट)">
+                                    ~7 km (15–20 mins via auto or cab)
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="travel-item">
+                            <span class="travel-icon">🚄</span>
+                            <div>
+                                <h4 data-en="Tundla Junction (TDL)" data-hi="टूंडला जंक्शन (TDL)">
+                                    Tundla Junction (TDL)
+                                </h4>
+                                <p data-en="~19 km (30–35 mins via NH-19, major express train hub)"
+                                   data-hi="लगभग 19 किमी (NH-19 से 30–35 मिनट, प्रमुख एक्सप्रेस ट्रेन जंक्शन)">
+                                    ~19 km (30–35 mins via NH-19, major express train hub)
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="travel-item">
+                            <span class="travel-icon">🛣️</span>
+                            <div>
+                                <h4 data-en="By Road / Highway" data-hi="सड़क मार्ग / हाईवे">
+                                    By Road / Highway
+                                </h4>
+                                <p data-en="Situated right off NH-19 (Agra–Kanpur Highway) at Raja Ka Taal, easily accessible from Agra &amp; Delhi-NCR."
+                                   data-hi="राजा का ताल पर NH-19 (आगरा–कानपुर हाईवे) के ठीक पास स्थित, आगरा और दिल्ली-NCR से आसानी से पहुँचा जा सकता है।">
+                                    Situated right off NH-19 (Agra–Kanpur Highway) at Raja Ka Taal, easily accessible from Agra &amp; Delhi-NCR.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="winter-note">
+                        <span style="font-size: 1.25rem;">🧣</span>
+                        <p data-en="Winter Note: Mid-January evenings in Firozabad are chilly—guests are kindly advised to bring warm shawls and jackets."
+                           data-hi="सर्दी का ध्यान रखें: मध्य जनवरी में फ़िरोज़ाबाद की शामें और रातें ठंडी होती हैं—कृपया गर्म शॉल एवं जैकेट साथ लाएँ।">
+                            Winter Note: Mid-January evenings in Firozabad are chilly—guests are kindly advised to bring warm shawls and jackets.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PAGE 4: FAMILY / SWAGAT-KARTA & CONTACTS ==================== -->
+        <section id="page-family" class="page-view">
+            <div class="page-banner">
+                <p class="page-kicker" data-en="With Warm Regards" data-hi="स्नेहाकांक्षी एवं स्वागताकांक्षी">With Warm Regards</p>
+                <h2 class="page-title" data-en="Family &amp; Contacts" data-hi="परिवार एवं संपर्क सूत्र">Family &amp; Contacts</h2>
+            </div>
+
+            <div class="page-content">
+                <!-- SWAGAT-KARTA & BLESSINGS CARD -->
+                <div class="swagat-box">
+                    <p class="swagat-label" data-en="Awaiting Your Presence" data-hi="दर्शनाभिलाषी">Awaiting Your Presence</p>
+                    <h3 class="swagat-name" data-en="Smt. Kalpana Jain &amp; Family" data-hi="श्रीमती कल्पना जैन एवं परिवार">Smt. Kalpana Jain &amp; Family</h3>
+
+                    <div class="swagat-divider"></div>
+
+                    <p class="swagat-label" data-en="With Warm Regards" data-hi="विनीत">With Warm Regards</p>
+                    <h3 class="swagat-name" data-en="Family of Late Shri Anand Kumar Jain (Alampur Wale)" data-hi="स्व. श्री आनंद कुमार जैन (आलमपुर वाले) का परिवार">Family of Late Shri Anand Kumar Jain (Alampur Wale)</h3>
+
+                    <div class="swagat-divider"></div>
+
+                    <p class="swagat-label" data-en="Request the Pleasure of Your Company" data-hi="निवेदक">Request the Pleasure of Your Company</p>
+                    <h3 class="swagat-name" data-en="Smt. Kalpana Jain" data-hi="श्रीमती कल्पना जैन">Smt. Kalpana Jain</h3>
+                </div>
+
+                <!-- EDITABLE: FAMILY CONTACTS -->
+                <div class="contacts-grid">
+                    <div class="contact-card">
+                        <h4 class="contact-name" data-en="Aditya Jain" data-hi="आदित्य जैन">Aditya Jain</h4>
+                        <p class="contact-phone">+91 7906411717</p>
+                        <div class="contact-btns">
+                            <a href="tel:+917906411717" class="btn-call">
+                                <span>📞</span>
+                                <span data-en="Call" data-hi="कॉल करें">Call</span>
+                            </a>
+                            <a href="https://wa.me/917906411717" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                                <span>💬</span>
+                                <span data-en="WhatsApp" data-hi="व्हाट्सएप">WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h4 class="contact-name" data-en="Aman Jain" data-hi="अमन जैन">Aman Jain</h4>
+                        <p class="contact-phone">+91 7983138298</p>
+                        <div class="contact-btns">
+                            <a href="tel:+917983138298" class="btn-call">
+                                <span>📞</span>
+                                <span data-en="Call" data-hi="कॉल करें">Call</span>
+                            </a>
+                            <a href="https://wa.me/917983138298" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                                <span>💬</span>
+                                <span data-en="WhatsApp" data-hi="व्हाट्सएप">WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FIXED ROYAL BOTTOM NAVIGATION BAR ==================== -->
+    <nav class="bottom-nav" aria-label="Wedding App Navigation">
+        <button type="button" class="nav-tab active" data-target="home" onclick="navigateTo('home')">
+            <span class="nav-icon">🏰</span>
+            <span data-en="Home" data-hi="मुख्य">Home</span>
+        </button>
+        <button type="button" class="nav-tab" data-target="schedule" onclick="navigateTo('schedule')">
+            <span class="nav-icon">📅</span>
+            <span data-en="Schedule" data-hi="कार्यक्रम">Schedule</span>
+        </button>
+        <button type="button" class="nav-tab" data-target="venue" onclick="navigateTo('venue')">
+            <span class="nav-icon">📍</span>
+            <span data-en="Venue" data-hi="स्थान">Venue</span>
+        </button>
+        <button type="button" class="nav-tab" data-target="family" onclick="navigateTo('family')">
+            <span class="nav-icon">🙏</span>
+            <span data-en="Family" data-hi="परिवार">Family</span>
+        </button>
+    </nav>
+
+    <!-- ==================== SEND BLESSINGS THANK-YOU MODAL ==================== -->
+    <div id="blessingsModal" class="modal-backdrop" role="dialog" aria-modal="true" onclick="closeBlessingsModal(event)">
+        <div class="modal-box">
+            <div class="modal-emoji">🙏🌸✨</div>
+            <h3 class="modal-title" data-en="Send Your Blessings" data-hi="अपना आशीर्वाद भेजें">Send Your Blessings</h3>
+            <p class="modal-text" data-en="Write your name and message. WhatsApp will open; press Send there." data-hi="अपना नाम और संदेश लिखें। व्हाट्सएप खुलने पर Send दबाएँ।">Write your name and message. WhatsApp will open; press Send there.</p>
+            <input id="blessName" class="bless-field" type="text" maxlength="60" placeholder="Your name / आपका नाम" aria-label="Your name">
+            <textarea id="blessMsg" class="bless-field" rows="3" maxlength="400" placeholder="Your blessing / आपका आशीर्वाद" aria-label="Your blessing"></textarea>
+            <button type="button" class="btn-gold" onclick="submitBlessing()">
+                <span data-en="Send on WhatsApp" data-hi="व्हाट्सएप पर भेजें">Send on WhatsApp</span>
+            </button>
+            <button type="button" class="bless-close" onclick="closeBlessingsModal()" data-en="Close" data-hi="बंद करें">Close</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite">✓ Address Copied!</div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        /* ==================== 1. BILINGUAL TOGGLE (EN / HI) ==================== */
+        let currentLang = 'en';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+            document.body.classList.toggle('lang-hi', lang === 'hi');
+
+            document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+            document.getElementById('btnHi').classList.toggle('active', lang === 'hi');
+
+            document.querySelectorAll('[data-en][data-hi]').forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${lang}`);
+            });
+        }
+
+        /* ==================== 2. APP-STYLE MULTI-PAGE NAVIGATION ==================== */
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page-view').forEach(page => {
+                page.classList.remove('active');
+            });
+            const targetPage = document.getElementById(`page-${pageId}`);
+            if (targetPage) {
+                targetPage.classList.add('active');
+            }
+
+            document.querySelectorAll('.nav-tab').forEach(tab => {
+                tab.classList.toggle('active', tab.getAttribute('data-target') === pageId);
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /* ==================== 3. OPENING CURTAIN & PETAL SHOWER ==================== */
+        function openInvitation() {
+            const overlay = document.getElementById('curtainOverlay');
+            overlay.classList.add('opened');
+            document.body.classList.remove('curtain-locked');
+
+            launchPetals(32);
+
+            if (!isMusicPlaying) {
+                toggleMusic();
+            }
+        }
+
+        function launchPetals(count = 36) {
+            const layer = document.getElementById('petalsLayer');
+            const colors = [
+                'linear-gradient(135deg, #F43F5E, #BE123C)', // Rose
+                'linear-gradient(135deg, #FB923C, #EA580C)', // Marigold
+                'linear-gradient(135deg, #FDE047, #D4AF37)', // Gold
+                'linear-gradient(135deg, #FDA4AF, #E11D48)'  // Soft Pink Rose
+            ];
+
+            for (let i = 0; i < count; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                const size = 10 + Math.random() * 10;
+                petal.style.width = size + 'px';
+                petal.style.height = (size * 1.25) + 'px';
+                petal.style.left = Math.random() * 100 + 'vw';
+                petal.style.background = colors[Math.floor(Math.random() * colors.length)];
+                petal.style.setProperty('--drift', ((Math.random() - 0.5) * 140) + 'px');
+                petal.style.animationDuration = (3.8 + Math.random() * 4.2) + 's';
+                petal.style.animationDelay = (Math.random() * 1.4) + 's';
+
+                layer.appendChild(petal);
+                setTimeout(() => petal.remove(), 9500);
+            }
+        }
+
+        /* ==================== 4. SEND BLESSINGS INTERACTIVE BUTTON ==================== */
+        function sendBlessings() {
+            launchPetals(48);
+            document.getElementById('blessingsModal').classList.add('open');
+        }
+
+        function closeBlessingsModal(event) {
+            if (!event || event.target === document.getElementById('blessingsModal')) {
+                document.getElementById('blessingsModal').classList.remove('open');
+            }
+        }
+
+        function submitBlessing() {
+            const name = document.getElementById('blessName').value.trim();
+            const msg = document.getElementById('blessMsg').value.trim();
+            if (!name || !msg) {
+                showToast(currentLang === 'hi' ? 'नाम और संदेश लिखें' : 'Please add your name and message');
+                return;
+            }
+            const text = `Blessings for Aditya & Juhi 🌸\n\n${msg}\n\n- ${name}`;
+            window.open(`https://wa.me/917906411717?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+            closeBlessingsModal();
+        }
+
+        /* ==================== 5. SAVE CARD AS IMAGE (html2canvas) ==================== */
+        function saveCardAsImage() {
+            const cardEl = document.getElementById('royal-invite-card');
+            if (typeof html2canvas === 'undefined') {
+                showToast(currentLang === 'hi' ? 'कृपया इंटरनेट कनेक्शन जाँचें' : 'Please check internet connection');
+                return;
+            }
+
+            showToast(currentLang === 'hi' ? 'कार्ड तैयार हो रहा है...' : 'Preparing your royal card...');
+
+            html2canvas(cardEl, {
+                scale: 2.5,
+                useCORS: true,
+                backgroundColor: '#4A0404'
+            }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = 'Aditya-Juhi-Wedding-Invite.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+                showToast(currentLang === 'hi' ? '✓ कार्ड डाउनलोड हो गया!' : '✓ Invitation Card Saved!');
+            }).catch(() => {
+                showToast(currentLang === 'hi' ? 'कार्ड सेव करने में त्रुटि हुई' : 'Could not save card image');
+            });
+        }
+
+        /* ==================== 6. ROMANTIC BACKGROUND MUSIC (MP3 + WARM PIANO/HARP FALLBACK) ==================== */
+        let isMusicPlaying = false;
+        let usingSynth = false;
+        let audioCtx = null;
+        let masterGain = null;
+        let arpeggioTimer = null;
+
+        const bgMusic = document.getElementById('bgMusic');
+        const musicBtn = document.getElementById('musicBtn');
+        const iconOn = document.getElementById('iconSoundOn');
+        const iconOff = document.getElementById('iconSoundOff');
+
+        function setMusicUI(playing) {
+            isMusicPlaying = playing;
+            musicBtn.classList.toggle('playing', playing);
+            iconOn.style.display = playing ? 'block' : 'none';
+            iconOff.style.display = playing ? 'none' : 'block';
+        }
+
+        // Warm Romantic Piano/Harp Arpeggio (Cmaj7 - Am7 - Fmaj7 - G6) with low-pass warmth
+        function startRomanticSynth() {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!audioCtx) audioCtx = new AudioCtx();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            masterGain = audioCtx.createGain();
+            masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            masterGain.gain.exponentialRampToValueAtTime(0.22, audioCtx.currentTime + 1.2);
+
+            const warmFilter = audioCtx.createBiquadFilter();
+            warmFilter.type = 'lowpass';
+            warmFilter.frequency.setValueAtTime(1150, audioCtx.currentTime);
+
+            warmFilter.connect(masterGain);
+            masterGain.connect(audioCtx.destination);
+
+            const chords = [
+                [261.63, 329.63, 392.00, 493.88, 523.25], // Cmaj7
+                [220.00, 261.63, 329.63, 392.00, 440.00], // Am7
+                [174.61, 220.00, 261.63, 329.63, 349.23], // Fmaj7
+                [196.00, 246.94, 293.66, 329.63, 392.00]  // G6
+            ];
+
+            let chordIdx = 0;
+            let noteIdx = 0;
+
+            function playWarmNote() {
+                if (!isMusicPlaying || !audioCtx) return;
+                const now = audioCtx.currentTime;
+                const chord = chords[chordIdx];
+                const freq = chord[noteIdx];
+
+                // Soft Piano/Harp Pluck
+                const osc = audioCtx.createOscillator();
+                const noteGain = audioCtx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, now);
+
+                noteGain.gain.setValueAtTime(0.0001, now);
+                noteGain.gain.linearRampToValueAtTime(0.28, now + 0.06);
+                noteGain.gain.exponentialRampToValueAtTime(0.0008, now + 2.4);
+
+                osc.connect(noteGain);
+                noteGain.connect(warmFilter);
+                osc.start(now);
+                osc.stop(now + 2.5);
+
+                // Soft Sustain Pad on first note of each chord
+                if (noteIdx === 0) {
+                    const padOsc = audioCtx.createOscillator();
+                    const padGain = audioCtx.createGain();
+                    padOsc.type = 'sine';
+                    padOsc.frequency.setValueAtTime(chord[0] / 2, now);
+
+                    padGain.gain.setValueAtTime(0.0001, now);
+                    padGain.gain.linearRampToValueAtTime(0.16, now + 0.9);
+                    padGain.gain.exponentialRampToValueAtTime(0.0008, now + 3.4);
+
+                    padOsc.connect(padGain);
+                    padGain.connect(warmFilter);
+                    padOsc.start(now);
+                    padOsc.stop(now + 3.5);
+                }
+
+                noteIdx++;
+                if (noteIdx >= chord.length) {
+                    noteIdx = 0;
+                    chordIdx = (chordIdx + 1) % chords.length;
+                }
+            }
+
+            usingSynth = true;
+            playWarmNote();
+            arpeggioTimer = setInterval(playWarmNote, 650);
+        }
+
+        function stopRomanticSynth() {
+            if (arpeggioTimer) {
+                clearInterval(arpeggioTimer);
+                arpeggioTimer = null;
+            }
+            if (audioCtx) {
+                audioCtx.close();
+                audioCtx = null;
+            }
+            usingSynth = false;
+        }
+
+        function toggleMusic() {
+            if (isMusicPlaying) {
+                if (usingSynth) {
+                    stopRomanticSynth();
+                } else {
+                    bgMusic.pause();
+                }
+                setMusicUI(false);
+            } else {
+                // Try playing custom music.mp3 first; fall back to warm romantic synth if missing
+                bgMusic.volume = 0.65;
+                const playPromise = bgMusic.play();
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        usingSynth = false;
+                        setMusicUI(true);
+                    }).catch(() => {
+                        setMusicUI(true);
+                        startRomanticSynth();
+                    });
+                } else {
+                    setMusicUI(true);
+                    startRomanticSynth();
+                }
+            }
+        }
+
+        /* ==================== 7. LIVE COUNTDOWN (15 JAN 2027, 11:00 AM IST) ==================== */
+        const weddingTarget = new Date("2027-01-15T11:00:00+05:30").getTime();
+
+        function updateCountdown() {
+            const diff = weddingTarget - Date.now();
+            if (diff <= 0) {
+                document.getElementById('countdownGrid').innerHTML =
+                    `<div style="grid-column: 1 / -1; color: var(--gold-light); font-weight: 600; padding: 0.6rem;">
+                        ${currentLang === 'hi' ? 'शुभ विवाह की हार्दिक शुभकामनाएँ! 🎉' : 'Happy Wedding Day! 🎉'}
+                    </div>`;
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('cdDays').textContent = String(days).padStart(2, '0');
+            document.getElementById('cdHours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cdMins').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cdSecs').textContent = String(secs).padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        /* ==================== 8. COPY ADDRESS & TOAST ==================== */
+        function copyVenueAddress() {
+            const addr = "Neelkanth Garden, Ali Nagar Kenjra, Raja Ka Taal, Firozabad, Uttar Pradesh";
+            const ta = document.createElement('textarea');
+            ta.value = addr;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            ta.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                showToast(currentLang === 'hi' ? '✓ पता कॉपी हो गया!' : '✓ Address Copied!');
+            } catch (e) {
+                console.error(e);
+            }
+            document.body.removeChild(ta);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2500);
+        }
+    </script>
+</body>
+</html>
